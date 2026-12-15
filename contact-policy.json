@@ -1,30 +1,35 @@
 {
   "company": "LILU GROUP LTD",
-  "primary": {
-    "display": "+44 7519 630186",
-    "href": "tel:+447519630186"
-  },
-  "secondary": {
-    "display": "+44 7731 577783",
-    "clickToCall": false
-  },
-  "brands": [
-    "LILU GROUP LTD",
+  "effective": "2026-12-15",
+  "supersedes": "Earlier all-brand telephone instruction",
+  "telephoneEnabledBrands": [
     "Aevora Engineering",
-    "MedelixTech",
+    "MedelixTech"
+  ],
+  "telephoneDisabledBrands": [
+    "LILU GROUP LTD",
     "GrantAlto",
     "UniPathWorld",
     "FinShift",
     "NOM NOM",
     "Kakapo Energy"
   ],
+  "consultancyTelephone": {
+    "primary": {
+      "display": "+44 7519 630186",
+      "href": "tel:+447519630186"
+    },
+    "secondary": {
+      "display": "+44 7731 577783",
+      "clickToCall": false
+    }
+  },
   "requirements": [
-    "Use international format only",
-    "Only primary is linked",
-    "Secondary plain text; disable mobile telephone auto-detection where supported",
-    "Maintain independent brand identity",
-    "Apply to footers, contact, support, company information, signatures and relevant branded documents",
-    "Verify desktop and mobile before public release",
+    "Consultancy brands: both numbers in international format, primary click-to-call only; secondary plain text",
+    "Other brands: no public company telephone numbers, use verified email and contact forms",
+    "Do not remove legally required contact disclosures; escalate any applicable requirement",
+    "Maintain independent visual identity",
+    "Verify desktop and mobile before release",
     "No new paid services"
   ]
 }
