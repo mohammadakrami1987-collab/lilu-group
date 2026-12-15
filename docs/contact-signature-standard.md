@@ -1,53 +1,8 @@
-# Official email signature contact blocks
+# Official contact signature standard — owner override 15 December 2026
 
-Use the relevant brand's existing logo, staff name, role and verified email/domain. Replace only the telephone block with the following. In HTML-capable signatures, link the primary telephone to `tel:+447519630186`; keep the secondary telephone plain text. Email clients may independently auto-detect numbers; do not add a secondary hyperlink.
-
-## LILU GROUP LTD
+Use existing verified brand email, name, role, logo and legal wording. Only Aevora Engineering and MedelixTech may show the official telephone numbers:
 
 Primary: [+44 7519 630186](tel:+447519630186)  
-Secondary: +44 7731 577783  
-LILU GROUP LTD
+Secondary: +44 7731 577783
 
-## Aevora Engineering
-
-Primary: [+44 7519 630186](tel:+447519630186)  
-Secondary: +44 7731 577783  
-Part of LILU GROUP LTD
-
-## MedelixTech
-
-Primary: [+44 7519 630186](tel:+447519630186)  
-Secondary: +44 7731 577783  
-Part of LILU GROUP LTD
-
-## GrantAlto
-
-Primary: [+44 7519 630186](tel:+447519630186)  
-Secondary: +44 7731 577783  
-Part of LILU GROUP LTD
-
-## UniPathWorld
-
-Primary: [+44 7519 630186](tel:+447519630186)  
-Secondary: +44 7731 577783  
-Part of LILU GROUP LTD
-
-## FinShift
-
-Primary: [+44 7519 630186](tel:+447519630186)  
-Secondary: +44 7731 577783  
-Part of LILU GROUP LTD
-
-## NOM NOM
-
-Primary: [+44 7519 630186](tel:+447519630186)  
-Secondary: +44 7731 577783  
-Part of LILU GROUP LTD
-
-## Kakapo Energy
-
-Primary: [+44 7519 630186](tel:+447519630186)  
-Secondary: +44 7731 577783  
-Part of LILU GROUP LTD
-
-Apply to existing email templates, stationery, quotations, invoices and branded materials after verifying the individual source. These are canonical replacement blocks, not confirmation that external mailbox signatures have been installed.
+For LILU GROUP LTD, GrantAlto, UniPathWorld, FinShift, NOM NOM and Kakapo Energy use verified brand email and contact form only; omit telephone numbers. This supersedes the previous all-brand telephone policy. Do not invent addresses or publish nonfunctional contact forms. Preserve mandatory legal disclosures and escalate if a telephone disclosure is legally required. Existing external mailbox signatures and artwork still need verification.
